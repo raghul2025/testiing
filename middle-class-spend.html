@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+       *{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#ffffff;
+    color:#000;
+}
+
+@media screen and (max-width:1400px){
+.cards-container{
+    margin-top:15px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}}
+
+@media screen and (max-width:970px){
+.cards-container{
+    margin-top:15px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}}
+@media screen and (max-width:750px){
+.cards-container{
+    margin-top:15px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}}
+@media screen and (max-width:495px){
+.cards-container{
+    margin-top:15px;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+}
+}
+
+nav{
+    color:#000;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:15px;
+    padding:10px;
+    background-color: #f9f9f9;
+}
+img{
+    height:170px;
+    width:200px;
+}
+.pic-container{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:15px;
+    padding:10px;
+}
+.money{
+    position:sticky;
+    top:0;  
+    background-color:#f9f9f9;
+    color:#000;
+    padding:30px;
+    margin-top:10px;
+    text-align: center;
+    font-size:30px;
+    box-shadow: 10px 10px 10px 10px rgb(0,0,0,0.1);
+}
+input{
+    text-align: center;
+    height:35px;
+    width:40px;
+    border-radius:5px;
+    background-color: #ffffff;
+    color:#000;
+    border:2px solid #000;
+}
+img.p-img{
+    height:160px;
+    width:230px;
+    border-radius:5px;
+}
+h3{
+    margin-top:10px;
+    margin-bottom:7px;
+}
+p{
+    margin-bottom:8px;
+}
+button{
+    color:#ffffff;
+    background-color:#007bff;
+    padding:10px;
+    border-radius: 10px;
+    border:none;
+    font-size:18px;
+    width:120px;
+}
+.cards-container{
+    text-align: center;
+    padding:15px;
+}
+.card{
+    box-shadow: 0 10px 30px rgb(0,0,0,0.1);
+    font-family:sans-serif;
+    padding:10px;
+}
+    </style>   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spend Your Money</title>
+</head>
+<body>
+    <nav>
+       <h1><i class="bi bi-bank" id="icon"></i> Spend Your Money</h1>
+    </nav>
+    <div class="pic-container">
+        <img src="d:\HTML\html images\vip.jpg">
+        <h2>Middle-class Man</h2>   
+    </div>
+
+    <div class="money" id="money">₹0</div>
+
+    <div class="cards-container">
+        <div class="card">
+            <img src="d:\HTML\html images\current-bill-2.jpg" class="p-img">
+            <h3>Current bill</h3>
+            <p>₹900</p>
+            <input class="inputbox" id="inputBox1" value="0">
+            <button onclick="buy(900,'inputBox1')">Pay</button>
+        </div>
+
+        <div class="card">
+            <img src="d:\HTML\html images\house-rent.jpg" class="p-img">
+            <h3>House rent</h3>
+            <p>₹5,000</p>
+            <input class="inputbox" id="inputBox2" value="0">
+            <button onclick="buy(5000,'inputBox2')">Pay</button>
+        </div>
+
+        <div class="card">
+            <img src="d:\HTML\html images\biriyani.jpg" class="p-img">
+            <h3>Biriyani</h3>
+            <p>₹100</p>
+            <input class="inputbox" id="inputBox3" value="0">
+            <button onclick="buy(100,'inputBox3')">Buy now</button>
+        </div>
+
+        <div class="card">
+            <img src="D:\HTML\html images\r15.webp" class="p-img">
+            <h3>Bike</h3>
+            <p>₹1,67,000</p>
+            <input class="inputbox" id="inputBox4" value="0">
+            <button onclick="buy(167000,'inputBox4')">Buy now</button>
+        </div>
+
+        <div class="card">
+        <img src="d:\HTML\html images\iPhone 16 Pro_ Sleek Innovation.png" class="p-img">
+        <h3>iPhone 16pro</h3>
+        <p>₹119,900</p>
+        <input class="inputbox" id="inputBox7" value="0">
+        <button onclick="buy(119900, 'inputBox7')">Buy now</button>
+    </div>
+
+    <div class="card">
+        <img src="../Billionaires-images/Cards-img/groceries.png" class="p-img">
+        <h3>Buy groceries for month</h3>
+        <p>₹2,000</p>
+        <input class="inputbox" id="inputBox8" value="0">
+        <button onclick="buy(2000, 'inputBox8')">Buy now</button>
+    </div>
+
+    <div class="card">
+        <img src="../Billionaires-images/Cards-img/mobile-recharge.png" class="p-img">
+        <h3>Mobile Recharge</h3>
+        <p>₹250</p>
+        <input class="inputbox" id="inputBox9" value="0">
+        <button onclick="buy(250, 'inputBox9')">Buy now</button>
+    </div>
+
+    <div class="card">
+        <img src="../Billionaires-images/Cards-img/petrol_pump.jpg" class="p-img">
+        <h3>Fil your Bike Tank</h3>
+        <p>₹250</p>
+        <input class="inputbox" id="inputBox9" value="0">
+        <button onclick="buy(250, 'inputBox9')">Buy now</button>
+    </div>
+
+    </div>
+
+    <script>
+        let totalmoney = 0;
+
+        // Ask salary when page loads
+        window.onload = function() {
+            let salary = prompt("Enter your salary (in ₹):");
+            if (salary && !isNaN(salary) && salary > 0) {
+                totalmoney = parseInt(salary);
+                let moneyFormatted = totalmoney.toLocaleString('en-IN');
+                document.getElementById("money").textContent = "₹" + moneyFormatted;
+            } else {
+                alert("Please refresh and enter a valid number!");
+            }
+        }
+
+        function buy(amount, inputId) {
+            let countBox = document.getElementById(inputId);
+            let currentCount = parseInt(countBox.value);
+
+            if (totalmoney >= amount) {
+                totalmoney -= amount;
+                currentCount++;
+            } else {
+                alert("Not enough money!");
+            }
+
+            let moneyFormatted = totalmoney.toLocaleString('en-IN');
+            document.getElementById("money").textContent = "₹" + moneyFormatted;
+            countBox.value = currentCount;
+        }
+    </script>
+</body>
+</html>
